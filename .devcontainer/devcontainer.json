@@ -1,0 +1,5 @@
+{
+  "name": "K8S Testing Env",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  // "postStartCommand": "bash .devcontainer/keep-alive.sh"
+}
